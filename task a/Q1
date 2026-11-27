@@ -1,5 +1,0 @@
-start
-input score
-if(score>=50) {print "pass"}
-else {print "failed"}
-end
