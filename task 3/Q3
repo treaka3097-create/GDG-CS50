@@ -10,6 +10,8 @@ cout<<"2.Withdraw"<<endl;
 cout<<"3.Check Balance"<<endl;
 
 int choice,current_balance=1000,amount;
+char again;
+do{
 cout<<"Enter your choice : ";
 cin>>choice;
 if(choice ==1){
@@ -36,5 +38,9 @@ cout<<"Current Balance : "<<current_balance<<" EGP"<<endl;
 else
 cout<<"Invalid Choice !"<<endl;
 
+cout<<"Do you want to try again ? (y/n)"<<endl;
+cin>>again;
+}
+while(again=='y'||again=='Y');
     return 0;
 }
