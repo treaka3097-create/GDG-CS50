@@ -1,0 +1,34 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+double a;
+cout<<"Enter first numbre : ";
+cin>>a;
+char op;
+cout<<"Enter Operator : ";
+cin>>op;
+double b;
+cout<<"Enter Second numbre : ";
+cin>>b;
+
+if(op=='/'&&b==0)
+cout<<"Cannot divide by 0 !"<<endl;
+else{
+if(op == '+'||op == '-'||op == '*'||op == '/'){
+if(op=='+')
+cout<<"Result = "<<a+b<<endl;
+else if(op=='-')
+cout<<"Result = "<<a-b<<endl;
+else if(op=='*')
+cout<<"Result = "<<a*b<<endl;
+else if(op=='/')
+cout<<"Result = "<<a/b<<endl;
+}
+else
+cout<<"Invalid operator !"<<endl;
+}
+    return 0;
+}
