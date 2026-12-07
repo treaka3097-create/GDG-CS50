@@ -1,0 +1,33 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+
+int n,sum=0;
+char again;
+do{
+cout<<"Enter number : ";
+cin>>n;
+for(int i =1;i<13;i++ ){
+cout<<n<< "*" <<i<< "=" <<n*i<<endl;
+}
+cout<<endl;
+
+cout<<"Even Results : "<<endl;
+for(int i =1;i<13;i++){
+if((n*i)%2==0){
+cout<<n*i<<"  ";
+sum=sum+(n*i);
+}
+}
+cout<<endl<<endl;
+cout<<"Sum of Even Results = "<<sum<<endl<<endl;
+
+cout<<"Do you want another table? (y/n): "<<endl;
+cin>>again;
+}
+while(again=='y'||again=='Y');
+    return 0;
+}
