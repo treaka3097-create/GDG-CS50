@@ -1,0 +1,25 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+int N,count_even=0,count_odd=0;
+cout<<"Enter N : ";
+cin>>N;
+for(int i = 1;i<=N;i++){
+if(i%2==0){
+cout<<i<<" - Even"<<endl;
+count_even++;
+}
+else{
+cout<<i<<" - Odd"<<endl;
+count_odd++;
+}
+}
+cout<<endl;
+cout<<"Even count : "<<count_even<<endl;
+cout<<"Odd count : "<<count_odd<<endl;
+
+    return 0;
+}
