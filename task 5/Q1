@@ -1,0 +1,55 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+int N;
+cout<<"Enter array size : ";
+cin>>N;
+int m[N],sum=0,evenCount=0,oddCount=0;
+cout<<"Enter array elements : ";
+for(int i=0;i<N;i++){
+cin>>m[i];
+if((m[i]%2)==0) evenCount++;
+else if((m[i]%2)!=0) oddCount++;
+sum+=m[i];
+}
+cout<<"Sum = "<<sum<<endl<<endl;
+
+double average =(double)sum/(oddCount+evenCount);
+cout<<"Average = "<<average<<endl<<endl;
+
+int Max=m[0],Min=m[0];
+for(int i=0;i<N;i++){
+if(m[i]>Max)
+Max=m[i];
+}
+cout<<"Maximum = "<<Max<<endl;
+
+for(int i=0;i<N;i++){
+if(m[i]<Min)
+Min=m[i];
+}
+cout<<"Minimum = "<<Min<<endl<<endl;
+
+cout<<"Even Numbers Count = "<<evenCount<<endl;
+
+cout<<"Odd Numbers Count = "<<oddCount<<endl<<endl;
+
+cout<<"Numbers Greater Than Average : "<<endl;
+for(int i=0;i<N;i++){
+if(average<m[i])
+cout<<m[i]<<"  ";
+}
+
+cout<<endl<<endl;
+
+cout<<"Numbers Less Than Average : "<<endl;
+for(int i=0;i<N;i++){
+if(average>m[i])
+cout<<m[i]<<"  ";
+}
+cout<<endl;
+return 0;
+}
